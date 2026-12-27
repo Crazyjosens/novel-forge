@@ -1,0 +1,39 @@
+# Dependencies and generated build output
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+
+# Local runtime state, logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+.dsh/
+
+# Environment files, credentials and private configuration
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Real manuscripts, imported books, plugin data and personal archives
+/novel-forge-data/
+/novel-forge-r1b-dev-data/
+/data/
+/works/
+/manuscripts/
+*.novel-data.json
+
+# Tests, probes and local migration scripts stay local only
+/test/
+/.probes/
+/scripts/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

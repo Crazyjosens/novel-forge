@@ -1,0 +1,4 @@
+- insert:
+    - id: novel-forge:plugin
+      name: novel-forge
+      config: {}

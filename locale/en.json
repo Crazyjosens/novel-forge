@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Novel Forge",
+    "description": "Independent novel production plugin (S3). Exposes private continuation, original new book, and works & checks; owns an isolated data directory, immutable versions, cross-process locks, backup and restore, and a hard work-type guard. B continuation uses evidence-backed truth/voice/thread context, plans an arc, drafts and reviews chapters with targeted patches, and stops at author checkpoints. It runs only on explicit start through the existing DSH default model; it does not add an API, switch models, write to any legacy plugin data store, or allow public export of the private work.",
+    "detail": "docs/DETAIL.md"
+  }
+}
